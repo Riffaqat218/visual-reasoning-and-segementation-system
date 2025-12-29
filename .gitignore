@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Large Models & Weights
+*.pt
+models/
+
+# Outputs
+result.png
+*.log
+
+# IDE
+.vscode/
+.idea/
